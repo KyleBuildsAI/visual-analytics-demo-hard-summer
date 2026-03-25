@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "HARD Summer Genre Evolution | 2015-2026",
+  title: "HARD Summer Genre Evolution | Kyle",
   description:
-    "Interactive visualization of how music genres have shifted at HARD Summer music festival from 2015 to 2026. Explore pie charts and trend data for every artist and genre.",
+    "I used Claude Code to research 800+ artist appearances across 11 years of HARD Summer lineups and visualize how the festival's genres have shifted from 2015 to 2026.",
 };
 
 export default function RootLayout({
